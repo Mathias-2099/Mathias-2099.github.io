@@ -16,7 +16,7 @@ const observer = new IntersectionObserver((entries) => {
 // Animación al cargar la página
 document.addEventListener('DOMContentLoaded', () => {
     // Animar elementos al scroll
-    const elements = document.querySelectorAll('.feature-card, .stat');
+    const elements = document.querySelectorAll('.feature-card, .stat, .screen-card, .team-card');
     elements.forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(20px)';

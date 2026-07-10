@@ -4,6 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ecoruta - Gestión Inteligente de Residuos</title>
+    <meta name="description" content="Ecoruta es la plataforma de gestión inteligente de residuos para reciclar de manera eficiente, encontrar puntos de acopio y ganar recompensas.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -11,8 +16,7 @@
     <nav class="navbar">
         <div class="container">
             <div class="logo">
-                <span class="logo-icon">♻️</span>
-                <span class="logo-text">Ecoruta</span>
+                <img src="image/logo-ecoruta.png" alt="Logo Ecoruta" class="logo-img">
             </div>
             <ul class="nav-links">
                 <li><a href="#home">Inicio</a></li>
@@ -93,49 +97,47 @@
     <section id="screens" class="screens">
         <div class="container">
             <h2 class="section-title">Pantallas de la Aplicación</h2>
-            <p class="section-subtitle">Conoce cómo funciona Ecoruta a través de sus principales características</p>
+            <p class="section-subtitle">Explora la interfaz real de Ecoruta y descubre cómo funciona nuestra app móvil</p>
             <div class="screens-grid">
                 <div class="screen-card">
-                    <div class="screen-image screen-1">
-                        <span class="screen-emoji">📱</span>
+                    <div class="phone-mockup">
+                        <div class="notch"></div>
+                        <img src="image/pip-pantalla1.png" alt="Pantalla Principal de Ecoruta">
                     </div>
-                    <h3>Dashboard Principal</h3>
-                    <p>Accede a un panel intuitivo con tu perfil, puntos acumulados y datos de reciclaje en tiempo real.</p>
+                    <div class="screen-info">
+                        <h3>Dashboard Principal</h3>
+                        <p>Navega de forma intuitiva por la pantalla principal de Ecoruta, desde donde podrás acceder a todas las secciones y gestionar tus opciones rápidas.</p>
+                    </div>
                 </div>
                 <div class="screen-card">
-                    <div class="screen-image screen-2">
-                        <span class="screen-emoji">🗺️</span>
+                    <div class="phone-mockup">
+                        <div class="notch"></div>
+                        <img src="image/pip-pantalla2.png" alt="Mapa de Puntos de Acopio">
                     </div>
-                    <h3>Mapa Interactivo</h3>
-                    <p>Ubica los puntos de acopio más cercanos con información de horarios y tipos de residuos aceptados.</p>
+                    <div class="screen-info">
+                        <h3>Puntos de Acopio</h3>
+                        <p>Visualiza en tiempo real un mapa detallado con la ubicación de los centros de reciclaje y puntos de acopio más cercanos a tu posición.</p>
+                    </div>
                 </div>
                 <div class="screen-card">
-                    <div class="screen-image screen-3">
-                        <span class="screen-emoji">📊</span>
+                    <div class="phone-mockup">
+                        <div class="notch"></div>
+                        <img src="image/pip-pantalla3.png" alt="Campañas Ambientales">
                     </div>
-                    <h3>Estadísticas</h3>
-                    <p>Visualiza gráficas de tu impacto ambiental y compara tu progreso con otros usuarios.</p>
+                    <div class="screen-info">
+                        <h3>Campañas Ambientales</h3>
+                        <p>Descubre y únete a las campañas ecológicas activas y futuras, consultando fechas programadas y el total de participantes que se suman al cambio.</p>
+                    </div>
                 </div>
                 <div class="screen-card">
-                    <div class="screen-image screen-4">
-                        <span class="screen-emoji">🎁</span>
+                    <div class="phone-mockup">
+                        <div class="notch"></div>
+                        <img src="image/pip-pantalla4.png" alt="Cronograma de Recolección">
                     </div>
-                    <h3>Tienda de Recompensas</h3>
-                    <p>Canjea tus puntos por productos ecológicos y descuentos en establecimientos aliados.</p>
-                </div>
-                <div class="screen-card">
-                    <div class="screen-image screen-5">
-                        <span class="screen-emoji">👥</span>
+                    <div class="screen-info">
+                        <h3>Cronograma de Recolección</h3>
+                        <p>Consulta las próximas fechas de recolección de residuos en tu zona y recibe notificaciones sobre el tipo de residuo a separar.</p>
                     </div>
-                    <h3>Comunidad</h3>
-                    <p>Participa en desafíos, campañas y conecta con otros miembros comprometidos con el medio ambiente.</p>
-                </div>
-                <div class="screen-card">
-                    <div class="screen-image screen-6">
-                        <span class="screen-emoji">🔔</span>
-                    </div>
-                    <h3>Notificaciones</h3>
-                    <p>Recibe recordatorios automáticos sobre recolección de residuos y nuevas campañas disponibles.</p>
                 </div>
             </div>
         </div>
@@ -217,6 +219,9 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
+            <div class="footer-logo">
+                <img src="image/logo-ecoruta.png" alt="Logo Ecoruta" class="logo-img">
+            </div>
             <p>&copy; 2026 Ecoruta. Todos los derechos reservados.</p>
             <div class="footer-links">
                 <a href="#">Privacidad</a>
